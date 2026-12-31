@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/laser-tattoo-removal",
+      "destination": "/laser-tattoo-removal.html"
+    }
+  ]
+}
